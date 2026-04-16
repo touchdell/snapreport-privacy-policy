@@ -6,24 +6,22 @@
     <title>Privacy Policy — SnapReport</title>
     <meta
       name="description"
-      content="Privacy policy for the SnapReport app: local processing, camera and storage permissions."
+      content="Privacy policy for SnapReport: local processing, no personal data collection."
     />
     <style>
       :root {
         color-scheme: light dark;
-        --bg: #fafafa;
-        --fg: #1a1a1a;
-        --muted: #555;
-        --border: #e0e0e0;
-        --accent: #0b57d0;
+        --fg: #111;
+        --muted: #444;
+        --bg: #fff;
+        --border: #ddd;
       }
       @media (prefers-color-scheme: dark) {
         :root {
+          --fg: #eee;
+          --muted: #bbb;
           --bg: #121212;
-          --fg: #f2f2f2;
-          --muted: #b0b0b0;
           --border: #333;
-          --accent: #8ab4f8;
         }
       }
       * {
@@ -31,12 +29,10 @@
       }
       body {
         margin: 0;
-        min-height: 100vh;
-        font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu,
-          Cantarell, "Noto Sans", sans-serif;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
         line-height: 1.6;
-        background: var(--bg);
         color: var(--fg);
+        background: var(--bg);
       }
       main {
         max-width: 40rem;
@@ -48,13 +44,12 @@
         line-height: 1.25;
         margin: 0 0 1rem;
       }
-      p {
-        margin: 0 0 1rem;
-      }
       h2 {
         font-size: 1.1rem;
-        margin: 2rem 0 0.75rem;
-        font-weight: 600;
+        margin: 1.75rem 0 0.5rem;
+      }
+      p {
+        margin: 0 0 1rem;
       }
       ul {
         margin: 0 0 1rem;
@@ -63,46 +58,39 @@
       li {
         margin-bottom: 0.35rem;
       }
-      a {
-        color: var(--accent);
-      }
-      footer {
-        margin-top: 2.5rem;
-        padding-top: 1.5rem;
-        border-top: 1px solid var(--border);
-        font-size: 0.9rem;
+      .muted {
         color: var(--muted);
+      }
+      a {
+        color: inherit;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 2px;
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--border);
+        margin: 2rem 0;
       }
     </style>
   </head>
   <body>
     <main>
       <h1>Privacy Policy for SnapReport</h1>
-      <p>
-        SnapReport respects your privacy. This app does not collect, store, or
-        share any personal data.
-      </p>
+      <p>SnapReport respects your privacy. This app does not collect, store, or share any personal data.</p>
 
       <h2>Permissions</h2>
       <ul>
-        <li>
-          <strong>Camera:</strong> Used to capture images for PDF conversion.
-        </li>
-        <li>
-          <strong>Storage:</strong> Used to save generated PDF files on your
-          device.
-        </li>
+        <li><strong>Camera:</strong> Used to capture images for PDF conversion.</li>
+        <li><strong>Storage:</strong> Used to save generated PDF files on your device.</li>
       </ul>
 
-      <p>
-        All processing happens locally on your device. No data is sent to any
-        server.
-      </p>
+      <p>All processing happens locally on your device. No data is sent to any server.</p>
 
-      <footer>
+      <hr />
+      <p class="muted">
         If you have any questions, contact:
         <a href="mailto:touchkopcenter@email.com">touchkopcenter@email.com</a>.
-      </footer>
+      </p>
     </main>
   </body>
 </html>
